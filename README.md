@@ -35,7 +35,7 @@ Windows 可以保存、解压和修改源码。要生成能装进 iPhone 的版�
 
 默认分支的提交会触发 GitHub Actions 的 `iPhone build`。也可以从 Actions 页面手动运行。工作流使用公开仓库的标准 `macos-26` 构建机，先运行每日限额的回归用例，再用 Xcode 编译 iPhone 模拟器版和未签名的真机 Release 版，并检查四个扩展是否随主应用打包。
 
-成功运行后可从 Artifacts 下载 `AppTimeLimit-iPhone-Simulator`，其中包含模拟器用的 App 和实际启动后的截图。安装到实体 iPhone 需要上节所列的开发者签名。[云端构建记录](https://github.com/jiahuaxiao5/app-time-limit-ios/actions/workflows/ios.yml)
+成功运行后，`AppTimeLimit-iPhone-Simulator` 提供模拟器用的 App 和启动截图，`AppTimeLimit-iPhone-unsigned` 提供为实体 iPhone 编译的未签名 Release App。两者均可在构建页面的 Artifacts 区域下载。安装到实体 iPhone 需要上节所列的开发者签名。[云端构建记录](https://github.com/jiahuaxiao5/app-time-limit-ios/actions/workflows/ios.yml)
 
 ## 验证
 
