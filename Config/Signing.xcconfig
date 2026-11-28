@@ -1,0 +1,4 @@
+// Choose a unique reverse-DNS identifier and enter your Apple Developer Team ID here.
+LIMIT_BUNDLE_BASE = com.localtime.applimit
+LIMIT_APP_GROUP = group.$(LIMIT_BUNDLE_BASE)
+DEVELOPMENT_TEAM =
